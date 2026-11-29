@@ -50,9 +50,6 @@ blocks:
             info: "Eine Pflicht sagt must. Ellie schlägt nur vor, ins Kino zu gehen."
         explanation: Could heißt „könnte“ oder „könnten“. Ellie macht einen Vorschlag, Sophie muss nichts.
         hint: Schau, was Ellie nennt, und überlege, ob sie etwas verlangt.
-        links:
-          - title: Lernlandkarte Englisch · Modalverben could, might, should
-            url: https://lernapps.net/apps/map/englisch/c/modalverben-could-might-should/
   - type: section
     id: neu
     title: Vier neue Wörter, auch ohne Kupplung
@@ -101,9 +98,6 @@ blocks:
         distractors: [You must play tennis.]
         explanation: Could schlägt vor, might sagt vielleicht, should gibt einen Rat.
         hint: Frag dich, ob jemand etwas vorschlägt, vermutet oder rät.
-        links:
-          - title: Lernlandkarte Englisch · Modalverben could, might, should
-            url: https://lernapps.net/apps/map/englisch/c/modalverben-could-might-should/
       - type: language-task
         id: modalverben-wahl
         languages: { source: de, target: en }
@@ -130,9 +124,6 @@ blocks:
         items: [You must go home., You should go home., You could go home., You might go home.]
         explanation: "Auf dieser Skala steht must ganz fest, should ist ein Rat, could ein Vorschlag und might nur vielleicht."
         hint: Schau auf die Skala. Welcher Satz verlangt am meisten?
-        links:
-          - title: Lernlandkarte Englisch · Modalverben could, might, should
-            url: https://lernapps.net/apps/map/englisch/c/modalverben-could-might-should/
       - type: language-task
         id: modalverben-schreiben
         languages: { source: de, target: en }

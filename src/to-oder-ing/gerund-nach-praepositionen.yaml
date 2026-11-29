@@ -28,9 +28,6 @@ blocks:
             info: "Der Wagen braucht das -ing: playing."
         explanation: Nach enjoy sitzt die Kupplung -ing.
         hint: "Das Verb enjoy gehört zu den Loks mit der Kupplung -ing. Schau, ob der Wagen -ing hat und ob ein to dazwischen sitzt."
-        links:
-          - title: Lernlandkarte Englisch · Gerundium nach Präpositionen
-            url: https://lernapps.net/apps/map/englisch/c/gerund-nach-praepositionen/
   - type: section
     id: lesen
     title: Interview mit Amir
@@ -65,9 +62,6 @@ blocks:
             info: "Die Schulzeitung stellt nur die Fragen."
         explanation: Amir hat Mr Hill eine kurze E-Mail geschrieben.
         hint: Suche das Wort „writing“.
-        links:
-          - title: Lernlandkarte Englisch · Gerundium nach Präpositionen
-            url: https://lernapps.net/apps/map/englisch/c/gerund-nach-praepositionen/
       - type: text
         text: |
           **Millbrook Times:** What will you do at the club?
@@ -92,9 +86,6 @@ blocks:
         text: Man muss schon gut Gitarre spielen können, um beim Club mitzumachen.
         answer: false
         explanation: Amir sagt, dass man auch ohne Vorkenntnisse mitmachen kann.
-        links:
-          - title: Lernlandkarte Englisch · Gerundium nach Präpositionen
-            url: https://lernapps.net/apps/map/englisch/c/gerund-nach-praepositionen/
       - type: text
         text: |
           **Millbrook Times:** What are your plans?
@@ -131,9 +122,6 @@ blocks:
             info: "Von einem neuen Lied steht nichts im Interview."
         explanation: Nach dem Spielen reden die Mitglieder über ihre Fehler.
         hint: Suche das Wort „After“.
-        links:
-          - title: Lernlandkarte Englisch · Gerundium nach Präpositionen
-            url: https://lernapps.net/apps/map/englisch/c/gerund-nach-praepositionen/
       - type: single-choice
         id: praeposition-belegen
         text: "Welcher Satz zeigt, dass der Club auch für Anfänger offen ist?"
@@ -149,9 +137,6 @@ blocks:
             info: "Das ist ein Plan für Dezember und sagt nichts über Anfänger."
         explanation: Der Satz mit without sagt, dass man ohne Vorkenntnisse beitreten kann.
         hint: Suche den Satz, in dem „nichts wissen“ vorkommt.
-        links:
-          - title: Lernlandkarte Englisch · Gerundium nach Präpositionen
-            url: https://lernapps.net/apps/map/englisch/c/gerund-nach-praepositionen/
       - type: open-task
         id: praeposition-meinung
         task: "Würdest du gern in einen Club wie Amirs gehen, oder welchen Club würdest du gründen? Schreibe zwei bis drei Sätze auf Deutsch oder Englisch und nenne einen Grund."
@@ -213,9 +198,6 @@ blocks:
           - Amir leaves without to say goodbye.
         explanation: "Jede Präposition (about, of, at, without) fordert die -ing-Form, und jeder Ausdruck hat seine feste Präposition."
         hint: "Achte auf die Präposition vor dem Wagen und darauf, wie der Wagen endet: Nach about, of, at und without steht -ing, nie to + Grundform. Jeder Ausdruck hat seine feste Präposition, zum Beispiel good at, nicht good in."
-        links:
-          - title: Lernlandkarte Englisch · Gerundium nach Präpositionen
-            url: https://lernapps.net/apps/map/englisch/c/gerund-nach-praepositionen/
       - type: language-task
         id: praeposition-kupplung
         languages: { source: de, target: en }
@@ -242,9 +224,6 @@ blocks:
         items: [Peter, is, excited, about, going, to, the, zoo.]
         explanation: Die Lok is excited, dann die Kupplung about + -ing, zuletzt der Wagen going.
         hint: Hinter about steht die -ing-Form.
-        links:
-          - title: Lernlandkarte Englisch · Gerundium nach Präpositionen
-            url: https://lernapps.net/apps/map/englisch/c/gerund-nach-praepositionen/
       - type: language-task
         id: praeposition-schreiben
         languages: { source: de, target: en }

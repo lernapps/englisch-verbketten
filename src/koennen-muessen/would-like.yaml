@@ -44,9 +44,6 @@ blocks:
             info: "Give me ist ein Befehl („gib mir“). Das klingt unfreundlich."
         explanation: I'd like klingt freundlicher als I want, vor allem mit please.
         hint: Welcher Satz klingt, als würdest du etwas fordern, und welcher, als würdest du bitten?
-        links:
-          - title: Lernlandkarte Englisch · Höfliche Wünsche mit would like
-            url: https://lernapps.net/apps/map/englisch/c/would-like/
   - type: section
     id: neu
     title: Die erste Lok mit Kupplung
@@ -98,9 +95,6 @@ blocks:
         distractors: [I'd like you carry my bag.]
         explanation: Vor einem Nomen steht keine Kupplung, vor einem Verb steht to, und eine andere Person steht vor dem to.
         hint: Frag dich, ob danach ein Nomen, ein Verb oder eine Person mit Verb folgt.
-        links:
-          - title: Lernlandkarte Englisch · Höfliche Wünsche mit would like
-            url: https://lernapps.net/apps/map/englisch/c/would-like/
       - type: language-task
         id: would-like-kupplung
         languages: { source: de, target: en }
@@ -127,9 +121,6 @@ blocks:
         items: [Amir, would, like, to, play, football.]
         explanation: Erst kommt wer, dann die Lok would like, dann die Kupplung to, dann der Wagen play.
         hint: Zwischen would like und play fehlt noch die Kupplung.
-        links:
-          - title: Lernlandkarte Englisch · Höfliche Wünsche mit would like
-            url: https://lernapps.net/apps/map/englisch/c/would-like/
       - type: language-task
         id: would-like-schreiben
         languages: { source: de, target: en }

@@ -28,9 +28,6 @@ blocks:
             info: "Drink ist ein unregelmäßiges Verb und bekommt kein -ed. Solche Verben lernst du in drei Formen."
         explanation: Die drei Formen von drink sind drink, drank, drunk. Die dritte Form brauchst du in diesem Kapitel immer wieder.
         hint: Denk an go – went – gone. Die dritte Form steht an dritter Stelle.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv
-            url: https://lernapps.net/apps/map/englisch/c/passiv/
   - type: section
     id: lesen
     title: "Millbrook Times: Der Bericht"
@@ -72,9 +69,6 @@ blocks:
         text: Die Bühne wurde von den Lehrern gebaut.
         answer: false
         explanation: Die Bühne wurde von den älteren Schülern gebaut.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv
-            url: https://lernapps.net/apps/map/englisch/c/passiv/
       - type: text
         text: |
           A lot of food was sold at the stalls. Mrs Parker's carrot cake was eaten in ten minutes! Tea and coffee were served by the parents, and the money was collected in a big jar. As every year, it is used for new books for the school library.
@@ -107,9 +101,6 @@ blocks:
             info: Die Papierfahnen hingen schon in der Halle. Von Geld dafür steht nichts da.
         explanation: Das Geld wird für neue Bücher in der Schulbibliothek benutzt.
         hint: Lies den Satz mit as every year noch einmal.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv
-            url: https://lernapps.net/apps/map/englisch/c/passiv/
       - type: text
         text: |
           In the afternoon a short play was performed by Sophie, Ellie and Amir. Peter's drawings were shown on the wall, and a prize was won by his class. Then the fair was finished with a song, and the hall was cleaned by everybody. Everybody says it was the best fair of the year.
@@ -149,9 +140,6 @@ blocks:
             info: Die Bühne haben die älteren Schüler gebaut.
         explanation: Sophie, Ellie und Amir haben am Nachmittag ein kurzes Stück aufgeführt.
         hint: Lies den letzten Textabschnitt noch einmal.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv
-            url: https://lernapps.net/apps/map/englisch/c/passiv/
       - type: single-choice
         id: passiv-belegen
         text: Welcher Satz aus dem Bericht sagt, dass der Kuchen sehr schnell weg war?
@@ -167,9 +155,6 @@ blocks:
             info: Dieser Satz handelt vom Geld und nicht vom Kuchen.
         explanation: Der Satz mit in ten minutes belegt, dass der Kuchen schnell weg war.
         hint: Achte auf die Zeitangabe.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv
-            url: https://lernapps.net/apps/map/englisch/c/passiv/
       - type: open-task
         id: passiv-meinung
         task: "Welche Aufgabe hättest du beim Herbstfest am liebsten übernommen? Schreibe zwei bis drei Sätze auf Deutsch oder Englisch und nenne einen Grund."
@@ -236,9 +221,6 @@ blocks:
         distractors: [The cup was broke by Peter., The biscuits was bought by Mrs Parker.]
         explanation: Die Lok zeigt Zeit und Zahl (is, was, were), und der Wagen fährt in der dritten Form.
         hint: Achte auf die Zeit und darauf, ob es eins oder mehrere sind.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv
-            url: https://lernapps.net/apps/map/englisch/c/passiv/
       - type: language-task
         id: passiv-wahl
         languages: { source: de, target: en }
@@ -266,9 +248,6 @@ blocks:
         items: [The, soup, was, cooked, by, Ellie.]
         explanation: Erst kommt das, was getan wurde (The soup), dann die Lok was, dann der Wagen cooked in der dritten Form und zuletzt der Täter mit by.
         hint: Der Satz beginnt mit dem, was gekocht wurde. Danach folgen Lok und Wagen, und am Schluss sagst du, von wem.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv
-            url: https://lernapps.net/apps/map/englisch/c/passiv/
       - type: language-task
         id: passiv-umdrehen
         languages: { source: de, target: en }

@@ -28,9 +28,6 @@ blocks:
             info: "Be allein sagt noch nichts über die Zeit. Will macht den Satz zur Zukunft."
         explanation: Vor dem Wagen fahren zwei Loks, will und be. Will zeigt die Zeit, be gehört zum Passiv.
         hint: Zähle die Wörter vor baked.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv in weiteren Zeiten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zeiten/
   - type: section
     id: lesen
     title: Der Chat von Donnerstagabend
@@ -69,9 +66,6 @@ blocks:
         text: Die Tische sind schon geliefert worden.
         answer: false
         explanation: Amir schreibt, dass die Tische noch nicht geliefert worden sind.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv in weiteren Zeiten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zeiten/
       - type: text
         text: |
           **Ellie:** What about the cakes? The cakes will be baked on Friday evening, my mum says.
@@ -116,9 +110,6 @@ blocks:
             info: Die Plakate sind schon gedruckt und aufgehängt.
         explanation: Die Lautsprecher müssen vor dem Fest getestet werden.
         hint: Lies Amirs Nachricht über die Musik noch einmal.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv in weiteren Zeiten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zeiten/
       - type: text
         text: |
           **Sophie:** I can wrap them tonight. Who will open the doors on Saturday?
@@ -155,9 +146,6 @@ blocks:
             info: Die Lautsprecher werden erst am Freitag getestet.
         explanation: Schon erledigt sind die Plakate. Kuchen und Lautsprecher kommen erst am Freitag dran.
         hint: Achte auf has been (schon erledigt) und will be (kommt erst noch).
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv in weiteren Zeiten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zeiten/
       - type: single-choice
         id: zeiten-belegen
         text: Welcher Satz aus dem Chat sagt, dass die Halle vor einer bestimmten Zeit nicht geöffnet werden kann?
@@ -173,9 +161,6 @@ blocks:
             info: Dieser Satz sagt, dass die Tische noch nicht da sind, und sagt nichts über die Halle.
         explanation: Can't be opened sagt, dass die Halle vor der genannten Zeit nicht geöffnet werden kann.
         hint: Suche den Satz mit can't.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv in weiteren Zeiten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zeiten/
       - type: open-task
         id: zeiten-meinung
         task: "Stell dir vor, du organisierst das Schulfest. Was muss nach deiner Meinung unbedingt vorher erledigt sein? Schreibe zwei bis drei Sätze auf Deutsch oder Englisch und nenne einen Grund."
@@ -233,9 +218,6 @@ blocks:
         distractors: [The room will been cleaned tomorrow., The tickets have already be sold.]
         explanation: Hinter has und have steht been, hinter will und can steht be. Der Wagen fährt immer in der dritten Form.
         hint: Achte darauf, ob hinter der ersten Lok be oder been steht.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv in weiteren Zeiten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zeiten/
       - type: language-task
         id: zeiten-wahl
         languages: { source: de, target: en }
@@ -263,9 +245,6 @@ blocks:
         items: [The, tickets, must, be, shown, at, the, door.]
         explanation: Erst kommt, was getan wird (The tickets), dann die Lok must, dann be, dann der Wagen shown in der dritten Form.
         hint: Hinter must steht be, nicht to.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv in weiteren Zeiten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zeiten/
       - type: language-task
         id: zeiten-umdrehen
         languages: { source: de, target: en }
