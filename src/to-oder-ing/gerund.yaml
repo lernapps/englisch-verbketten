@@ -28,9 +28,6 @@ blocks:
             info: "Wrote ist die Vergangenheit und sagt, was gestern war."
         explanation: Das present progressive (be + -ing) sagt, was gerade passiert.
         hint: Welches Wort zeigt, dass es jetzt passiert?
-        links:
-          - title: Lernlandkarte Englisch · Das Gerundium
-            url: https://lernapps.net/apps/map/englisch/c/gerund/
   - type: section
     id: lesen
     title: Der Chat am Montagabend
@@ -57,9 +54,6 @@ blocks:
         text: Sophie spielt gerade Fußball im Park.
         answer: false
         explanation: Sie liest gerade ein Buch.
-        links:
-          - title: Lernlandkarte Englisch · Das Gerundium
-            url: https://lernapps.net/apps/map/englisch/c/gerund/
       - type: text
         text: |
           **Amir:** Hi both! What are you talking about?
@@ -90,9 +84,6 @@ blocks:
             info: "Von Zeit sagt Amir nichts."
         explanation: Don't mind heißt, dass etwas einen nicht stört.
         hint: Amir sagt „hard work, but …“.
-        links:
-          - title: Lernlandkarte Englisch · Das Gerundium
-            url: https://lernapps.net/apps/map/englisch/c/gerund/
       - type: text
         text: |
           **Amir:** Then I'll teach you! Learning an instrument is easier with a friend, and we can start on Saturday.
@@ -131,9 +122,6 @@ blocks:
             info: "Sophie vermeidet es, bei Kälte zu laufen."
         explanation: Sophie liest lieber, als Fußball zu spielen.
         hint: Lies Sophies ersten Beitrag noch einmal.
-        links:
-          - title: Lernlandkarte Englisch · Das Gerundium
-            url: https://lernapps.net/apps/map/englisch/c/gerund/
       - type: single-choice
         id: gerund-belegen
         text: "Welcher Satz aus dem Chat zeigt, dass Sophie nicht gern vor anderen singt?"
@@ -149,9 +137,6 @@ blocks:
             info: "Hier geht es um Laufen bei Kälte, nicht um Singen."
         explanation: Der Satz mit hate sagt, dass Sophie nicht vor der Klasse singen mag.
         hint: Suche das Wort „hate“.
-        links:
-          - title: Lernlandkarte Englisch · Das Gerundium
-            url: https://lernapps.net/apps/map/englisch/c/gerund/
       - type: open-task
         id: gerund-meinung
         task: "Was machst du in deiner Freizeit gern, und was vermeidest du? Schreibe zwei bis drei Sätze auf Deutsch oder Englisch und nenne einen Grund."
@@ -213,9 +198,6 @@ blocks:
           - Mrs Parker avoids to drive at night.
         explanation: Nach enjoy und avoid steht nur -ing. Nach like (und love, hate, prefer) geht -ing und auch to; hier übst du -ing.
         hint: "Prüfe, welche Form der Wagen hat: Nach enjoy und avoid steht -ing, nie to. Am Satzanfang ist die -ing-Form das Subjekt."
-        links:
-          - title: Lernlandkarte Englisch · Das Gerundium
-            url: https://lernapps.net/apps/map/englisch/c/gerund/
       - type: language-task
         id: gerund-kupplung
         languages: { source: de, target: en }
@@ -242,9 +224,6 @@ blocks:
         items: [Amir, avoids, telling, bad, jokes.]
         explanation: Erst die Lok avoids, dann der Wagen telling mit der Kupplung -ing.
         hint: Hinter avoids steht kein to.
-        links:
-          - title: Lernlandkarte Englisch · Das Gerundium
-            url: https://lernapps.net/apps/map/englisch/c/gerund/
       - type: language-task
         id: gerund-schreiben
         languages: { source: de, target: en }

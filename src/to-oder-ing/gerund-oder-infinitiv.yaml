@@ -28,9 +28,6 @@ blocks:
             info: "Nach about braucht der Wagen -ing: seeing."
         explanation: Nach einer Präposition steht die -ing-Form.
         hint: "Welches Wort steht vor dem Verb? Nach einer Präposition wie about steht nie to + Grundform und nie die Grundform allein, sondern der Wagen in der -ing-Form."
-        links:
-          - title: Lernlandkarte Englisch · Gerundium oder Infinitiv
-            url: https://lernapps.net/apps/map/englisch/c/gerund-oder-infinitiv/
   - type: section
     id: lesen
     title: Sophies Blog am Mittwoch
@@ -67,9 +64,6 @@ blocks:
             info: "Von einer Kamera steht nichts im Blog."
         explanation: Sie ist stehen geblieben, um Luft zu holen.
         hint: Lies den ersten Satz nach den Stufen.
-        links:
-          - title: Lernlandkarte Englisch · Gerundium oder Infinitiv
-            url: https://lernapps.net/apps/map/englisch/c/gerund-oder-infinitiv/
       - type: text
         text: |
           I tried to stay calm, but my hands were wet. Then Ellie said, "Try counting the steps!" That helped a lot: one, two, three ... By step eighty I was almost happy. Ellie walked behind me and told me about her favourite films, and that helped too.
@@ -84,9 +78,6 @@ blocks:
         text: Ellie hat beim Steigen von ihren Lieblingsfilmen erzählt.
         answer: true
         explanation: Ellie ging hinter Sophie und erzählte von ihren Lieblingsfilmen. Auch das hat Sophie geholfen.
-        links:
-          - title: Lernlandkarte Englisch · Gerundium oder Infinitiv
-            url: https://lernapps.net/apps/map/englisch/c/gerund-oder-infinitiv/
       - type: text
         text: |
           At the top I remembered to hold the handrail, just as I promised myself. The wind was cold, but I did not care. The whole town looked like a toy town. I will always remember standing up there with my friends. Next time I will try to climb it without any help. Perhaps!
@@ -117,9 +108,6 @@ blocks:
             info: "Ellie ging hinter Sophie, nicht vor ihr."
         explanation: Sophie hat auf Ellies Tipp hin die Stufen gezählt.
         hint: Lies, was Ellie vorschlägt.
-        links:
-          - title: Lernlandkarte Englisch · Gerundium oder Infinitiv
-            url: https://lernapps.net/apps/map/englisch/c/gerund-oder-infinitiv/
       - type: single-choice
         id: wahl-belegen
         text: "Welcher Satz zeigt, dass Sophie gern an den Ausblick zurückdenkt?"
@@ -135,9 +123,6 @@ blocks:
             info: "Das ist ein Plan für das nächste Mal."
         explanation: Remember mit -ing heißt, dass man sich an etwas erinnert, das man getan hat.
         hint: Welcher Satz schaut zurück?
-        links:
-          - title: Lernlandkarte Englisch · Gerundium oder Infinitiv
-            url: https://lernapps.net/apps/map/englisch/c/gerund-oder-infinitiv/
       - type: open-task
         id: wahl-meinung
         task: "Sophie hat etwas versucht, wovor sie Angst hatte. Hast du auch schon einmal etwas probiert, das dir schwerfiel? Schreibe zwei bis drei Sätze auf Deutsch oder Englisch."
@@ -197,9 +182,6 @@ blocks:
           - Mrs Parker stops getting some bread.
         explanation: "Mit -ing geht es um die Handlung selbst (aufhören, sich erinnern). Mit to geht es um ein Ziel (anhalten, um etwas zu tun, daran denken, etwas zu tun)."
         hint: "Frag dich bei jedem Satz, ob etwas aufhört (stop + -ing), ob jemand etwas vorhat (stop oder remember + to) oder ob jemand zurückdenkt (remember + -ing)."
-        links:
-          - title: Lernlandkarte Englisch · Gerundium oder Infinitiv
-            url: https://lernapps.net/apps/map/englisch/c/gerund-oder-infinitiv/
       - type: language-task
         id: wahl-kupplung
         languages: { source: de, target: en }
@@ -226,9 +208,6 @@ blocks:
         items: [Amir, remembers, to, lock, the, door.]
         explanation: Die Lok remembers, dann die Kupplung to, dann der Wagen lock.
         hint: Amir denkt daran, etwas zu tun. Das ist die Kupplung to.
-        links:
-          - title: Lernlandkarte Englisch · Gerundium oder Infinitiv
-            url: https://lernapps.net/apps/map/englisch/c/gerund-oder-infinitiv/
       - type: language-task
         id: wahl-schreiben
         languages: { source: de, target: en }

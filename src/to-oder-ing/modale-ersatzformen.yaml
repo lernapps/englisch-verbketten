@@ -28,9 +28,6 @@ blocks:
             info: "Might heißt „vielleicht“."
         explanation: Must sagt, dass etwas Pflicht ist.
         hint: "Denk an die Schilder aus Kapitel 1: Welches Wort steht auf einem Schild, das etwas vorschreibt? Could macht einen Vorschlag, might sagt „vielleicht“."
-        links:
-          - title: Lernlandkarte Englisch · Ersatzformen der Modalverben
-            url: https://lernapps.net/apps/map/englisch/c/modale-ersatzformen/
   - type: section
     id: lesen
     title: Der Chat von Freitagabend
@@ -60,9 +57,6 @@ blocks:
         text: Ellie sagt, dass die Klasse am Dienstag um 7:30 Uhr in der Schule sein muss.
         answer: true
         explanation: Ellie schreibt, dass die Kinder am Dienstag um 7:30 Uhr in der Schule sein müssen.
-        links:
-          - title: Lernlandkarte Englisch · Ersatzformen der Modalverben
-            url: https://lernapps.net/apps/map/englisch/c/modale-ersatzformen/
       - type: text
         text: |
           **Ellie:** That was a museum. At the castle, Mr Hill says we aren't allowed to take photos inside.
@@ -85,9 +79,6 @@ blocks:
         text: Ellie sagt, dass die Klasse im Schloss die Uniform tragen muss.
         answer: false
         explanation: Ellie sagt, dass die Kinder ihre eigene Kleidung tragen können.
-        links:
-          - title: Lernlandkarte Englisch · Ersatzformen der Modalverben
-            url: https://lernapps.net/apps/map/englisch/c/modale-ersatzformen/
       - type: text
         text: |
           **Ellie:** Don't worry. Last year I wasn't able to climb it either. Maybe you will be able to do it next year!
@@ -119,9 +110,6 @@ blocks:
             info: "Von Zeit schreibt niemand."
         explanation: Sophie hat Höhenangst.
         hint: Lies Sophies letzte Sätze.
-        links:
-          - title: Lernlandkarte Englisch · Ersatzformen der Modalverben
-            url: https://lernapps.net/apps/map/englisch/c/modale-ersatzformen/
       - type: single-choice
         id: ersatz-belegen
         text: "Welcher Satz aus dem Chat sagt, dass Fotos im Schloss verboten sind?"
@@ -136,9 +124,6 @@ blocks:
             correct: false
             info: "Have to nennt eine Pflicht und sagt nichts über Fotos."
         explanation: Aren't allowed to sagt „dürfen nicht“.
-        links:
-          - title: Lernlandkarte Englisch · Ersatzformen der Modalverben
-            url: https://lernapps.net/apps/map/englisch/c/modale-ersatzformen/
       - type: open-task
         id: ersatz-meinung
         task: "Findest du die Regel richtig, dass man im Schloss keine Fotos machen darf? Schreibe zwei bis drei Sätze auf Deutsch oder Englisch und nenne einen Grund."
@@ -196,9 +181,6 @@ blocks:
         distractors: [Last week we musted study maths.]
         explanation: Die Ersatzformen bringen can, must und may in andere Zeiten.
         hint: "Schau zuerst auf das Zeitwort (gestern, letzte Woche, nächste Woche) und dann auf die Bedeutung: konnte nicht = wasn't able to, durfte nicht = wasn't allowed to, musste = had to."
-        links:
-          - title: Lernlandkarte Englisch · Ersatzformen der Modalverben
-            url: https://lernapps.net/apps/map/englisch/c/modale-ersatzformen/
       - type: language-task
         id: ersatz-wahl
         languages: { source: de, target: en }
@@ -225,9 +207,6 @@ blocks:
         items: [We, will, have, to, write, a, test.]
         explanation: Erst die Loks will und have, dann die Kupplung to, zuletzt der Wagen write.
         hint: Die Kupplung to sitzt direkt vor dem Wagen.
-        links:
-          - title: Lernlandkarte Englisch · Ersatzformen der Modalverben
-            url: https://lernapps.net/apps/map/englisch/c/modale-ersatzformen/
       - type: language-task
         id: ersatz-schreiben
         languages: { source: de, target: en }

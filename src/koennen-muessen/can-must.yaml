@@ -46,9 +46,6 @@ blocks:
             info: "In Sophies Satz steht kein not und kein n't, es ist keine Verneinung."
         explanation: Sophie sagt, was sie kann. Danach folgt das zweite Verb ohne Kupplung.
         hint: Welches deutsche Wort passt zu can?
-        links:
-          - title: Lernlandkarte Englisch · Can, must und needn't
-            url: https://lernapps.net/apps/map/englisch/c/can-must/
   - type: section
     id: neu
     title: Die Verbkette hat hier keine Kupplung
@@ -106,9 +103,6 @@ blocks:
         distractors: [You needn't eat here.]
         explanation: Can heißt „kann“, must „muss“, mustn't „darf nicht“ und needn't „muss nicht“.
         hint: Kann, muss, darf nicht oder muss nicht?
-        links:
-          - title: Lernlandkarte Englisch · Can, must und needn't
-            url: https://lernapps.net/apps/map/englisch/c/can-must/
       - type: language-task
         id: can-must-kupplung
         languages: { source: de, target: en }
@@ -144,18 +138,12 @@ blocks:
             info: "Must heißt „muss“. Das wäre eine Pflicht, Ellie muss aber nicht."
         explanation: Needn't heißt „muss nicht“, mustn't „darf nicht“.
         hint: Darf Ellie helfen? Muss sie?
-        links:
-          - title: Lernlandkarte Englisch · Can, must und needn't
-            url: https://lernapps.net/apps/map/englisch/c/can-must/
       - type: ordering
         id: can-must-reihenfolge
         text: Bringe die Wörter in die richtige Reihenfolge, so dass ein Satz entsteht.
         items: [Amir, must, read, the, book.]
         explanation: Erst kommt wer, dann die Lok must, dann der Wagen read und zuletzt, was gelesen wird.
         hint: Wer kann etwas? Danach kommen Lok und Wagen.
-        links:
-          - title: Lernlandkarte Englisch · Can, must und needn't
-            url: https://lernapps.net/apps/map/englisch/c/can-must/
       - type: language-task
         id: can-must-schreiben
         languages: { source: de, target: en }

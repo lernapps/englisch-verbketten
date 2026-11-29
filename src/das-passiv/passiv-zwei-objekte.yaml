@@ -28,9 +28,6 @@ blocks:
             info: "Gave ist das Verb und kein Objekt."
         explanation: Me ist die Person, a book ist die Sache. Das sind die zwei Objekte.
         hint: Frag dich, wer etwas bekommt.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv mit zwei Objekten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zwei-objekte/
   - type: section
     id: lesen
     title: "Sophie's diary · 14 October"
@@ -60,9 +57,6 @@ blocks:
         text: Mrs Parker hat Sophie einen Schal geschenkt.
         answer: true
         explanation: Sophie schreibt, dass ihr ein warmer Schal von Mrs Parker gegeben wurde.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv mit zwei Objekten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zwei-objekte/
       - type: text
         text: |
           At school Amir and Ellie were waiting for me. Amir had his birthday two days ago, so he knew exactly what to do. I was handed a small box by him, and inside were two cinema tickets! Then I was shown a video by Ellie: the whole class sang "Happy Birthday" for me.
@@ -96,9 +90,6 @@ blocks:
             info: Mrs Parker hat Sophie den Schal gegeben.
         explanation: Die Kinokarten waren in der Schachtel, die Sophie von Amir bekam.
         hint: Lies den Abschnitt über die Schule noch einmal.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv mit zwei Objekten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zwei-objekte/
       - type: text
         text: |
           In the evening Mr Hill sent me a message. I was told that there is no homework for me tonight, because it is my birthday! My mum and dad called from Germany, too. I was asked a hundred questions about the day. At dinner I was offered a second piece of cake, but I was too full. What a day! The best present was my friends.
@@ -130,9 +121,6 @@ blocks:
             info: Ellie hat Sophie ein Video gezeigt. Das hat mit Amirs Wissen nichts zu tun.
         explanation: Amir hatte seinen Geburtstag erst zwei Tage vorher und wusste deshalb, was er tun musste.
         hint: Lies den Satz mit two days ago.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv mit zwei Objekten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zwei-objekte/
       - type: single-choice
         id: zwei-objekte-belegen
         text: Welcher Satz aus dem Tagebuch zeigt, dass Sophie heute keine Hausaufgaben machen muss?
@@ -148,9 +136,6 @@ blocks:
             info: Dieser Satz erzählt von dem Geschenk von Amir und nicht von Hausaufgaben.
         explanation: Der Satz mit no homework zeigt, dass Sophie heute Abend nichts für die Schule tun muss.
         hint: Suche das Wort homework.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv mit zwei Objekten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zwei-objekte/
       - type: open-task
         id: zwei-objekte-meinung
         task: "Sophie schreibt: „The best present was my friends.“ Stimmst du ihr zu? Schreibe zwei bis drei Sätze auf Deutsch oder Englisch und nenne einen Grund."
@@ -218,9 +203,6 @@ blocks:
           ]
         explanation: Die Person steht vorn, dann folgen be und die dritte Form, danach die Sache und zuletzt der Täter mit by.
         hint: Achte darauf, ob eins oder mehrere vorn stehen, und ob der Wagen in der dritten Form fährt.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv mit zwei Objekten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zwei-objekte/
       - type: language-task
         id: zwei-objekte-wahl
         languages: { source: de, target: en }
@@ -248,9 +230,6 @@ blocks:
         items: [Amir, was, given, a, new, football.]
         explanation: Erst kommt die Person (Amir), dann die Lok was, dann der Wagen given und zuletzt die Sache.
         hint: Die Sache steht ganz am Ende, ohne to.
-        links:
-          - title: Lernlandkarte Englisch · Das Passiv mit zwei Objekten
-            url: https://lernapps.net/apps/map/englisch/c/passiv-zwei-objekte/
       - type: language-task
         id: zwei-objekte-umdrehen
         languages: { source: de, target: en }

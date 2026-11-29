@@ -28,9 +28,6 @@ blocks:
             info: "Would bekommt nie ein -s."
         explanation: Hinter would like sitzt die Kupplung to, und der Wagen steht in der Grundform.
         hint: "Bei Wünschen mit would like sitzt zwischen den beiden Verben eine Kupplung. Prüfe, ob sie fehlt, und ob would ein -s bekommt."
-        links:
-          - title: Lernlandkarte Englisch · Infinitivkonstruktionen
-            url: https://lernapps.net/apps/map/englisch/c/infinitivkonstruktionen/
   - type: section
     id: lesen
     title: Sophies Tagebuch am Sonntagabend
@@ -55,9 +52,6 @@ blocks:
         text: Sophie ist nervös, weil sie das Schloss langweilig findet.
         answer: false
         explanation: Sie ist nervös wegen des Turms mit den steilen Stufen.
-        links:
-          - title: Lernlandkarte Englisch · Infinitivkonstruktionen
-            url: https://lernapps.net/apps/map/englisch/c/infinitivkonstruktionen/
       - type: text
         text: |
           Mrs Parker came into my room tonight and asked, "Do you know what to wear?" I wasn't sure. She showed me where to find my old walking boots, and she gave me a small bag. "Take it to carry your lunch," she said. I am glad that I don't have to plan everything alone.
@@ -83,9 +77,6 @@ blocks:
             info: "Sie gibt Sophie nur eine Tasche für das Mittagessen."
         explanation: Mrs Parker zeigt Sophie, wo die Wanderschuhe sind.
         hint: Lies den Satz mit „showed me“.
-        links:
-          - title: Lernlandkarte Englisch · Infinitivkonstruktionen
-            url: https://lernapps.net/apps/map/englisch/c/infinitivkonstruktionen/
       - type: text
         text: |
           It is easy for me to talk about school or to ask for a ticket in English. But it is hard for me to say no when my friends want to go up a tall tower. Ellie says it is important for me to try it once. Perhaps she is right. I will go to the top in order to see the view, and I will hold the handrail all the time.
@@ -120,9 +111,6 @@ blocks:
             info: "Es ist Sonntagabend, morgen ist Montag. Der Ausflug ist erst am Dienstag, und darum will Sophie am Dienstag frisch sein."
         explanation: Sophie geht früh ins Bett, damit sie am Dienstag frisch ist.
         hint: Lies die letzten zwei Zeilen.
-        links:
-          - title: Lernlandkarte Englisch · Infinitivkonstruktionen
-            url: https://lernapps.net/apps/map/englisch/c/infinitivkonstruktionen/
       - type: single-choice
         id: infinitiv-belegen
         text: "Welcher Satz aus dem Tagebuch zeigt, dass Sophie etwas im Englischen leichtfällt?"
@@ -138,9 +126,6 @@ blocks:
             info: "Important heißt „wichtig“. Das ist Ellies Meinung, nicht Sophies Können."
         explanation: Der Satz mit easy sagt, was Sophie leichtfällt.
         hint: Suche das Adjektiv, das „leicht“ heißt.
-        links:
-          - title: Lernlandkarte Englisch · Infinitivkonstruktionen
-            url: https://lernapps.net/apps/map/englisch/c/infinitivkonstruktionen/
       - type: open-task
         id: infinitiv-meinung
         task: "Soll Sophie auf den Turm steigen, obwohl sie nervös ist? Schreibe zwei bis drei Sätze auf Deutsch oder Englisch und nenne einen Grund."
@@ -206,9 +191,6 @@ blocks:
           - Do you know how turn on the radio?
         explanation: "„um … zu“ heißt in order to, ein Fragewort braucht to + Grundform, und nach for und der Person folgt to."
         hint: "Achte auf das Wort vor dem Verb. „Um … zu“ ist in order to (nie for to), ein Fragewort braucht to + Grundform, und nach for und der Person folgt to."
-        links:
-          - title: Lernlandkarte Englisch · Infinitivkonstruktionen
-            url: https://lernapps.net/apps/map/englisch/c/infinitivkonstruktionen/
       - type: language-task
         id: infinitiv-kupplung
         languages: { source: de, target: en }
@@ -235,9 +217,6 @@ blocks:
         items: [Amir, studies, in, order, to, pass, the, test.]
         explanation: Erst die Lok, dann in order und die Kupplung to, zuletzt der Wagen pass.
         hint: Die Kupplung to sitzt direkt vor dem Wagen.
-        links:
-          - title: Lernlandkarte Englisch · Infinitivkonstruktionen
-            url: https://lernapps.net/apps/map/englisch/c/infinitivkonstruktionen/
       - type: language-task
         id: infinitiv-schreiben
         languages: { source: de, target: en }
